@@ -1,204 +1,111 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Junior CV</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Junior CV</title>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 
-    <style>
-        :root{
-            --title-font: "Playfair Display", serif;
-            --text-font: "Source Sans 3", sans-serif;
-        }
-
-        body{
-            margin: 0;
-            padding: 60px 40px;
-            font-family: var(--text-font);
-            background-color: #1b9a70; 
-            color: #f5f5f5;
-            line-height: 1.5;
-        }
-
-     
-        .top{
-            text-align: center;
-            margin-bottom: 50px;
-        }
-
-        .top h1{
-            font-family: var(--title-font);
-            font-weight: 800;
-            font-size: 42px;
-            margin: 0;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            color: #cdffd5; 
-        }
-
-        .top h2{
-            font-family: var(--title-font);
-            font-weight: 600;
-            font-size: 20px;
-            margin-top: 10px;
-        }
-
-  
-        .middle{
-            display: flex;
-            justify-content: space-between;
-            gap: 40px;
-        }
-
-        .left,
-        .right,
-        .under_left{
-            width: 30%;
-        }
-
-        .middle h3{
-            font-family: var(--title-font);
-            font-size: 18px;
-            font-weight: 700;
-            margin-bottom: 14px;
-            border-bottom: 2px solid #ffffff;
-            display: inline-block;
-            padding-bottom: 4px;
-        }
-
-        ul{
-            margin: 0;
-            padding-left: 18px;
-            font-size: 16px;
-            font-weight: 500;
-        }
-
-        li{
-            margin-bottom: 10px;
-        }
-
-   
-        .contact{
-            margin-top: 60px;
-            text-align: center;
-            font-size: 16px;
-        }
-
-        .contact a{
-            color: #b2ebf2;
-            text-decoration: none;
-            font-weight: 500;
-        }
-
-        .contact a:hover{
-            text-decoration: underline;
-        }
-
-   
-        .screenshots{
-            margin-top: 70px;
-            text-align: center;
-        }
-
-        .screenshots h3{
-            font-family: var(--title-font);
-            margin-bottom: 30px;
-        }
-
-        .screenshots img{
-            width: 900px;
-            max-width: 100%;
-            margin-bottom: 40px;
-            border-radius: 6px;
-        }
-
-    
-        @media (max-width: 900px){
-            .middle{
-                flex-direction: column;
-            }
-            .left,
-            .right,
-            .under_left{
-                width: 100%;
-            }
-        }
-    </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body id="page">
 
 
-    <div class="top">
-        <h1>Junior CV</h1>
-        <h2>Kseniia Masliuzhenko</h2>
+  <header id="hero" class="section section--photo section--fade-to-black">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+      <h1 id="title">JUNIOR CV</h1>
+      <h2 id="name">Kseniia Masliuzhenko</h2>
     </div>
+  </header>
 
-    <div class="middle">
+  <main id="main" class="section section--dark">
+    <div class="container">
 
-        <div class="left">
-            <h3>Languages</h3>
-            <ul>
-                <li>German — B2</li>
-                <li>English — B1</li>
-                <li>Ukrainian — C1</li>
+      <div id="columns" class="columns">
+
+        <section id="languages" class="block">
+          <h3 class="block__title">Languages</h3>
+          <div class="card">
+            <ul class="list">
+              <li>German — B2</li>
+              <li>English — B1</li>
+              <li>Ukrainian — C1</li>
             </ul>
-        </div>
+          </div>
+        </section>
 
-        <div class="right">
-            <h3>Education</h3>
-            <ul>
-                <li>
-                    16.10.2025 – present<br>
-                    QA Manual Course (Hillel)
-                </li>
-                <li>
-                    04.09.2019 – 30.05.2022<br>
-                    IT STEP Course
-                </li>
-                <li>
-                    01.09.2023 – present<br>
-                    Computer Technology<br>
-                    Kharkiv National University of Radioelectronics
-                </li>
+        <section id="education" class="block">
+          <h3 class="block__title">Education</h3>
+          <div class="card">
+            <ul class="list">
+              <li>
+                <b>16.10.2025 – present</b><br>
+                QA Manual Course (Hillel)
+              </li>
+              <li>
+                <b>04.09.2019 – 30.05.2022</b><br>
+                IT STEP Course
+              </li>
+              <li>
+                <b>01.09.2023 – present</b><br>
+                Computer Technology<br>
+                Kharkiv National University of Radioelectronics
+              </li>
             </ul>
-        </div>
+          </div>
+        </section>
 
-        <div class="under_left">
-            <h3>Skills</h3>
-            <ul>
-                <li>
-                    Manual Testing:<br>
-                    • Test case design (TestRail)<br>
-                    • Bug reporting (Jira)<br>
-                    • Functional testing<br>
-                    • Smoke testing<br>
-                    • Web testing
-                </li>
-                <li>Figma</li>
-                <li>HTML, CSS</li>
+        <section id="skills" class="block">
+          <h3 class="block__title">Skills</h3>
+          <div class="card">
+            <ul class="list">
+              <li>
+                <b>Manual Testing:</b><br>
+                • Test case design (TestRail)<br>
+                • Bug reporting (Jira)<br>
+                • Functional testing<br>
+                • Smoke testing<br>
+                • Web testing
+              </li>
+              <li>Figma</li>
+              <li>HTML, CSS</li>
             </ul>
+          </div>
+        </section>
+
+      </div>
+
+      <div id="contact" class="contact">
+        <div class="card card--center">
+          <a class="email-link" href="mailto:lilcasey000@gmail.com">lilcasey000@gmail.com</a>
         </div>
+      </div>
 
     </div>
+  </main>
 
-    <div class="contact">
-        Email:
-        <a href="mailto:lilcasey000@gmail.com">lilcasey000@gmail.com</a>
+  <section id="photo2" class="section section--photo section--photo2 section--fade-from-black">
+    <div class="overlay"></div>
+
+  </section>
+
+
+  <section id="screens" class="section section--dark">
+    <div class="container center">
+
+      <img class="shot" src="photo/details.png" alt="Jira issue details screenshot">
+
+      <img class="shot" src="photo/comments.png" alt="Jira comments and steps screenshot">
+
     </div>
-
- 
-    <div class="screenshots">
-
-        <img src="photo/details.png" alt="Jira Details Screenshot">
-
-    
-        <img src="photo/comments.png" alt="Jira Comments and Steps Screenshot">
-    </div>
+  </section>
 
 </body>
 </html>
